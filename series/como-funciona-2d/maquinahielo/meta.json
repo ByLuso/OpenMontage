@@ -1,0 +1,16 @@
+{
+  "n": 180,
+  "slug": "maquinahielo",
+  "comp_id": "MaquinaHielo",
+  "tema": "Cómo hace cubitos la máquina de hielo del congelador o la de bar",
+  "formato": "medio",
+  "portada": "Hielo con un calefactor",
+  "cta": "Sígueme y el próximo aparato lo eliges tú.",
+  "tiktok_gancho": "¿Sabías que el agua tiende a congelarse pura y deja los minerales atrás, en el agua que queda sin congelar? 🧊 ¿Qué crees que hace una máquina de bar con esa agua sobrante?",
+  "tiktok_hashtags": ["#comofunciona", "#hielo", "#cocina", "#ciencia", "#aprendeentiktok"],
+  "hospital": false,
+  "ganchos_descartados": [
+    "Todos creen que para hacer hielo solo hace falta frío… y están muy equivocados. (cierto a medias: el frío hace el hielo, pero el calor es solo para soltarlo; menos preciso)",
+    "La máquina de hielo esconde un secreto que casi nadie conoce: usa calor para soltar los cubitos. (válido, pero «calefactor» da más imagen)"
+  ]
+}

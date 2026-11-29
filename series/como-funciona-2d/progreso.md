@@ -60,6 +60,9 @@
 | 175 | detector de monóxido de carbono | detectorco/detectorco.mp4 (76,8 s) |
 | 176 | punto de recarga | puntorecarga/puntorecarga.mp4 (73,4 s) |
 | 177 | linterna de manivela | linternadinamo/linternadinamo.mp4 (70,3 s) |
+| 178 | autoclave del hospital | autoclave/autoclave.mp4 (68,2 s) (hospital) |
+| 179 | arrocera | arrocera/arrocera.mp4 (71,3 s) |
+| 180 | máquina de hielo | maquinahielo/maquinahielo.mp4 (73,3 s) |
 
 > 19-11: TikTok conectado (app Sandbox, subida a la bandeja con serie/tools/tiktok.py). Rutina diaria: serie/RUTINA_DIARIA.md, cola.json.
 > 20-11: entregados auriculares, boliborrable, jarrafiltro. En cola: escayola, pirolisis, gafasvr (21-11) y billetes (22-11).
@@ -68,3 +71,5 @@
 > 24-11: entregados alcoholimetro, telepeaje, fibraoptica. Tanda 163-168 hecha (tarde).
 > 27-11: tanda de la tarde (169, 172, 174) hecha por un solo agente.
 > 28-11: tanda de la tarde 175-177.
+
+> 29-11: tanda de la tarde 178-180.

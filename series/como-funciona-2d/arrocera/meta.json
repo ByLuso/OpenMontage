@@ -1,0 +1,16 @@
+{
+  "n": 179,
+  "slug": "arrocera",
+  "comp_id": "Arrocera",
+  "tema": "Cómo sabe la arrocera que el arroz ya está hecho (sin ordenador)",
+  "formato": "medio",
+  "portada": "La arrocera del imán",
+  "cta": "Sígueme y el próximo aparato lo eliges tú.",
+  "tiktok_gancho": "¿Sabías que a gran altura el agua hierve por debajo de cien grados, a unos 71 grados en la cima del Everest? 🏔️ ¿Qué crees que le pasaría al arroz allí?",
+  "tiktok_hashtags": ["#comofunciona", "#arrocera", "#cocina", "#ciencia", "#aprendeentiktok"],
+  "hospital": false,
+  "ganchos_descartados": [
+    "Todos creen que la arrocera tiene un ordenador que cuenta los minutos… y están muy equivocados. (falso para las modernas, que sí llevan electrónica; por eso el gancho dice «sencilla»)",
+    "Voy a abrir una arrocera y te juro que lo que hay dentro te va a volar la cabeza. (genérico, no promete nada concreto)"
+  ]
+}

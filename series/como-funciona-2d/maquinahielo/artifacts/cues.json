@@ -1,0 +1,11 @@
+[[1, "calefactor", "ding", 0.3],
+ [2, "enfría", "hiss", 0.25],
+ [4, "válvula", "click", 0.25],
+ [5, "termostato", "tick", 0.25],
+ [6, "calienta", "hum", 0.25],
+ [7, "paletas", "whoosh", 0.2],
+ [8, "lleno", "stamp", 0.3],
+ [9, "capa", "bubbles", 0.2],
+ [10, "transparentes", "ding", 0.3],
+ [11, "turbio", "pop", 0.25],
+ [12, "brazo", "click", 0.3]]

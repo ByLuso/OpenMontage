@@ -1,0 +1,16 @@
+{
+  "n": 178,
+  "slug": "autoclave",
+  "comp_id": "Autoclave",
+  "tema": "Cómo esteriliza el hospital el instrumental: el autoclave",
+  "formato": "medio",
+  "portada": "Una olla exprés gigante",
+  "cta": "Sígueme y el próximo aparato lo eliges tú.",
+  "tiktok_gancho": "¿Sabías que para comprobar que un esterilizador funciona se usan esporas de bacterias muy resistentes, y si alguna sobrevive el ciclo no vale? 🔬 ¿Por qué crees que eligen precisamente esporas?",
+  "tiktok_hashtags": ["#comofunciona", "#autoclave", "#hospital", "#ciencia", "#aprendeentiktok"],
+  "hospital": true,
+  "ganchos_descartados": [
+    "Todos creen que el instrumental del hospital se limpia con un desinfectante… y están muy equivocados. (premisa inventada: no consta que nadie lo crea)",
+    "El autoclave esconde un secreto que casi nadie conoce: el aire es su enemigo. (cierto, pero menos llamativo que la comparación con la olla exprés)"
+  ]
+}
