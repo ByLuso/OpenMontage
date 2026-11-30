@@ -71,5 +71,4 @@
 > 24-11: entregados alcoholimetro, telepeaje, fibraoptica. Tanda 163-168 hecha (tarde).
 > 27-11: tanda de la tarde (169, 172, 174) hecha por un solo agente.
 > 28-11: tanda de la tarde 175-177.
-
 > 29-11: tanda de la tarde 178-180.
