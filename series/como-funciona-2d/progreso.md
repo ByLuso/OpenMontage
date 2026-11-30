@@ -63,6 +63,9 @@
 | 178 | autoclave del hospital | autoclave/autoclave.mp4 (68,2 s) (hospital) |
 | 179 | arrocera | arrocera/arrocera.mp4 (71,3 s) |
 | 180 | máquina de hielo | maquinahielo/maquinahielo.mp4 (73,3 s) |
+| 181 | afeitadora eléctrica | afeitadora/afeitadora.mp4 (74,1 s) |
+| 182 | grifo de cerveza | grifocerveza/grifocerveza.mp4 (76,2 s) |
+| 183 | batidora de vaso | batidora/batidora.mp4 (74,3 s) |
 
 > 19-11: TikTok conectado (app Sandbox, subida a la bandeja con serie/tools/tiktok.py). Rutina diaria: serie/RUTINA_DIARIA.md, cola.json.
 > 20-11: entregados auriculares, boliborrable, jarrafiltro. En cola: escayola, pirolisis, gafasvr (21-11) y billetes (22-11).
@@ -72,3 +75,4 @@
 > 27-11: tanda de la tarde (169, 172, 174) hecha por un solo agente.
 > 28-11: tanda de la tarde 175-177.
 > 29-11: tanda de la tarde 178-180.
+> 30-11: tanda de la tarde 181-183.

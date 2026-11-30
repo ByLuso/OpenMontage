@@ -1,0 +1,16 @@
+{
+  "n": 182,
+  "slug": "grifocerveza",
+  "comp_id": "GrifoCerveza",
+  "tema": "Cómo sale la cerveza del grifo del bar",
+  "formato": "medio",
+  "portada": "Un gas empuja tu caña",
+  "cta": "Sígueme y el próximo aparato lo eliges tú.",
+  "tiktok_gancho": "¿Sabías que la primera lata con bolita hueca para hacer espuma salió a la venta en 1989? 🍺 ¿Prefieres la espuma cremosa o la normal?",
+  "tiktok_hashtags": ["#comofunciona", "#cerveza", "#ciencia", "#tecnologia", "#aprendeentiktok"],
+  "hospital": false,
+  "ganchos_descartados": [
+    "Todos creen que la cerveza sale del grifo porque la bombean… y están muy equivocados: la empuja un gas. (falso para las bombas manuales de barril de cask, que sí bombean)",
+    "Así se ve un barril de bar por dentro, y te juro que no te lo esperas: la empuja un gas. (no se abre ningún barril; peor promesa)"
+  ]
+}

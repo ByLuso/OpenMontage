@@ -1,0 +1,16 @@
+{
+  "n": 181,
+  "slug": "afeitadora",
+  "comp_id": "Afeitadora",
+  "tema": "Cómo corta la afeitadora eléctrica sin cortarte la piel",
+  "formato": "medio",
+  "portada": "Una lámina te salva",
+  "cta": "Sígueme y el próximo aparato lo eliges tú.",
+  "tiktok_gancho": "¿Sabías que el mismo inventor ideó antes una maquinilla con cargador de cuchillas inspirada en un fusil de repetición? 🔫 ¿Tú te afeitas con lámina o con cabezales?",
+  "tiktok_hashtags": ["#comofunciona", "#afeitadora", "#ciencia", "#tecnologia", "#aprendeentiktok"],
+  "hospital": false,
+  "ganchos_descartados": [
+    "Voy a abrir una afeitadora eléctrica y te juro que lo que hay dentro te va a volar la cabeza. (no promete nada concreto que se cumpla en el beat 2)",
+    "Una afeitadora eléctrica esconde una historia que casi nadie conoce: la patentó un militar. (la historia del invento va mejor como curiosidad)"
+  ]
+}
