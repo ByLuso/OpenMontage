@@ -16,7 +16,7 @@ El mensaje del paso 3 es el ÚNICO de la mañana: no escribas avisos, informes n
 
 ## Pasos
 1. **Comprobar el entorno** (desde `/home/user/OpenMontage`):
-   - Si no existe `projects/como-funciona/`, restaurarla desde git: `git fetch origin claude/zealous-pascal-d0s2ic && git checkout origin/claude/zealous-pascal-d0s2ic -- series/como-funciona-2d && mkdir -p projects && cp -r series/como-funciona-2d projects/como-funciona && git rm -r -q --cached series/como-funciona-2d && rm -rf series/como-funciona-2d`.
+   - Si no existe `projects/como-funciona/`, restaurarla desde git: `git fetch origin claude/zealous-pascal-d0s2ic && git checkout origin/claude/zealous-pascal-d0s2ic -- series/como-funciona-2d && mkdir -p projects && cp -r series/como-funciona-2d projects/como-funciona` (NO borres ni quites del índice `series/`: es la copia de seguridad de la rama). Tras un reinicio también se pierden los .mp4, `serie/musica/bed.mp3` y los tokens de TikTok: pedir al usuario la música y el enlace de permiso, y volver a renderizar los de `listos` (rq.sh) antes de subirlos. `pip install faster-whisper` si falta`.
    - Si falta `serie/musica/bed.mp3` (música «Funky», no está en git por licencia): pedírsela al usuario en el chat y usar mientras `bed_sint.mp3` solo si el usuario lo acepta; si no, entregar esa jornada sin música no: esperar.
    - Si `python3 serie/tools/tiktok.py status x` dice «No hay tokens», el permiso de TikTok se ha perdido: generar `auth-url`, pedir al usuario la dirección de vuelta y hacer `exchange`. Mientras tanto, entregar los vídeos en el chat (SendUserFile).
    - Instalar si faltan: `pip install faster-whisper`, `av==14.4.0` si `av` falla (o usar el arreglo ya presente en voz.py).
