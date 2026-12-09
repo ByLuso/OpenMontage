@@ -1,0 +1,16 @@
+# Copia este archivo como  credenciales/.env  y rellénalo. No lo subas nunca a GitHub.
+
+# --- Instagram (API de Meta, gratis) ---
+# Token de larga duración (60 días) de tu cuenta, con permisos instagram_basic,
+# instagram_content_publish, pages_show_list y pages_read_engagement.
+IG_ACCESS_TOKEN=
+# ID numérico de tu cuenta profesional de Instagram (no el @usuario).
+IG_USER_ID=
+# Versión de la API de Meta (pon la más reciente que veas en developers.facebook.com).
+IG_API_VERSION=v23.0
+# graph.facebook.com si conectaste Instagram mediante una página de Facebook (recomendado);
+# graph.instagram.com si usas "Instagram API with Instagram Login".
+IG_GRAPH_HOST=graph.facebook.com
+
+# --- YouTube ---
+# No va aquí: descarga el JSON del cliente OAuth y guárdalo como credenciales/client_secret.json

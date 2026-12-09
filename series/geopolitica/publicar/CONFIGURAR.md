@@ -8,7 +8,7 @@ Las claves se guardan en `credenciales/`, que está excluida de git: no se suben
 cd series\geopolitica\publicar
 pip install -r requirements.txt
 mkdir credenciales
-copy ejemplo.env credenciales\.env
+copy ejemplo_env.txt credenciales\.env
 ```
 
 ## 1. YouTube (unos 10 minutos)
