@@ -1,0 +1,156 @@
+{
+  "canal": "Luis Alberto · geopolítica",
+  "formato": {
+    "ancho": 1080,
+    "alto": 1920,
+    "fps": 30,
+    "video": "h264",
+    "audio": "aac",
+    "contenedor": "mp4"
+  },
+  "zonas_seguras_px": {
+    "arriba": 150,
+    "abajo": 450,
+    "derecha": 140,
+    "izquierda": 0
+  },
+  "paleta": {
+    "fondo": "#0B1220",
+    "mapa_relleno": "#1E293B",
+    "mapa_borde": "#334155",
+    "acento": "#F59E0B",
+    "alerta_caida": "#EF4444",
+    "subida_positivo": "#22C55E",
+    "texto": "#F8FAFC",
+    "texto_secundario": "#94A3B8",
+    "bando_a": "#F59E0B",
+    "bando_b": "#06B6D4"
+  },
+  "regla_bandos": "Dos bandos: ámbar frente a cian. Nunca rojo frente a verde.",
+  "tipografia": {
+    "titulares_cifras": [
+      "Bebas Neue",
+      "Anton"
+    ],
+    "cuerpo": [
+      "Inter",
+      "Montserrat Bold"
+    ],
+    "subtitulos": [
+      "Montserrat Black",
+      "Poppins Black"
+    ]
+  },
+  "tamanos_px": {
+    "cifra": [
+      180,
+      260
+    ],
+    "titular": [
+      90,
+      120
+    ],
+    "subtitulo": [
+      60,
+      70
+    ],
+    "contorno_subtitulo": 6
+  },
+  "subtitulos": {
+    "modo": "una_palabra",
+    "agrupar_cortas": [
+      "de",
+      "la",
+      "el",
+      "en",
+      "y",
+      "a",
+      "un",
+      "una",
+      "los",
+      "las",
+      "del",
+      "al",
+      "que",
+      "se",
+      "no"
+    ],
+    "posicion": "centro, dentro de zona segura",
+    "caja": "minusculas",
+    "color": "#F8FAFC",
+    "color_cifras_y_paises": "#F59E0B",
+    "contorno_px": [
+      6,
+      8
+    ],
+    "sombra": "suave",
+    "entrada": {
+      "escala_desde": 0.9,
+      "escala_hasta": 1.0
+    }
+  },
+  "elementos_fijos": {
+    "chapa_pilar": {
+      "posicion": "arriba-izquierda (bajo los 150 px)",
+      "valores": [
+        "ACTUALIDAD",
+        "ECONOMÍA",
+        "MILITAR",
+        "HISTORIA",
+        "ESPAÑA",
+        "¿POR QUÉ…?",
+        "TAL DÍA COMO HOY"
+      ]
+    },
+    "fuente_datos": {
+      "posicion": "abajo-izquierda (sobre los 450 px)",
+      "formato": "Fuente: {fuente}, {año}"
+    },
+    "marca_agua": {
+      "discreta": true
+    }
+  },
+  "efecto_comun": {
+    "rgb_split_px": 2,
+    "grano": 0.06,
+    "vineta": 0.25
+  },
+  "ilustracion": {
+    "ken_burns": [
+      1.0,
+      1.1
+    ],
+    "parallax": true,
+    "generacion": "Sin API de pago: prompts en prompts_imagenes.md para generarlos a mano en una herramienta gratuita; el agente sigue con el resto. Si aparece una vía gratuita y automática, se prueba y se anota aquí."
+  },
+  "audio": {
+    "voz": "Voz gratuita en español de España, masculina y grave. Candidata 1: edge-tts es-ES-AlvaroNeural (gratis, da tiempos por palabra). Candidata 2: Piper local es_ES (offline). Se fija en el primer vídeo y no se cambia.",
+    "voz_elegida": null,
+    "musica_db_bajo_voz": [
+      -24,
+      -20
+    ],
+    "ducking": true,
+    "sfx": {
+      "transicion": "whoosh",
+      "contador": "tick",
+      "cifra_gigante": "impact",
+      "mapa": "radar_bip",
+      "max_cada_s": 3
+    },
+    "lufs_objetivo": -14,
+    "musica_fuente": "Pixabay Music (gratis, clave ya configurada) o music_library/ propia sin copyright"
+  },
+  "montaje": {
+    "plano_s": [
+      2,
+      4
+    ],
+    "transiciones": [
+      "corte_seco",
+      "whoosh_cambio_tema",
+      "glitch_solo_regancho"
+    ]
+  },
+  "coste": "100% gratuito: ninguna API de pago ni crédito de pago. Ver AGENTE.md > 'Regla de coste cero'."
+}
