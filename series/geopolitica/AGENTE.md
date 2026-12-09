@@ -201,7 +201,8 @@ Reglas de montaje:
 3. `fuentes.md`: enlaces, fecha de los datos y licencias.
 4. `voz.mp3`, `final.mp4`, `portada.png` y `ilustraciones/` con cada imagen y su prompt.
 5. `publicacion.md`: texto para TikTok de menos de 150 caracteres con pregunta, 4-5 hashtags y 3 propuestas de texto de portada; recordatorio de activar la etiqueta de contenido IA.
-6. Línea nueva en `registro_videos.md`.
+6. `publicacion.json` para el script `publicar/publicar.py` (YouTube Shorts + Instagram Reels): título de menos de 100 caracteres, descripción, texto corto, hashtags, fuentes y `contiene_ia: true` (formato en `publicar/ejemplo_publicacion.json`).
+7. Línea nueva en `registro_videos.md`.
 
 ## Normas de seguridad y de plataforma
 - Nada de imágenes gráficas de muertos, heridos ni violencia explícita.

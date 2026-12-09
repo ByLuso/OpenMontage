@@ -1,0 +1,5 @@
+# Claves y tokens: NUNCA al repositorio
+credenciales/
+.env
+*.token.json
+client_secret*.json

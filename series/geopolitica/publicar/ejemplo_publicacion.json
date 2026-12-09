@@ -1,0 +1,19 @@
+{
+  "titulo": "El bolívar no perdió un 99,99 %. Perdió esto",
+  "descripcion": "Cómo Venezuela quitó 14 ceros a su moneda en 13 años. ¿Qué país crees que va después?",
+  "texto_corto": "Venezuela quitó 14 ceros a su moneda. ¿Quién va después? 👇",
+  "hashtags": ["#geopolitica", "#economia", "#historia", "#venezuela", "#inflacion"],
+  "fuentes": ["https://www.imf.org/...", "https://www.bcv.org.ve/..."],
+  "contiene_ia": true,
+  "youtube": {
+    "privacidad": "public",
+    "categoria": 25,
+    "etiquetas": ["geopolítica", "economía"],
+    "subir_portada": true,
+    "programar": null
+  },
+  "instagram": {
+    "compartir_en_feed": true,
+    "segundo_portada": 0.5
+  }
+}
